@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Green background -->
+  <rect width="400" height="400" fill="#00917C"/>
+
+  <!-- House / building icon in yellow -->
+  <!-- Roof chevron -->
+  <polyline points="110,195 200,115 290,195" fill="none" stroke="#F8C11A" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Top horizontal bar (right open) -->
+  <polyline points="130,215 270,215 270,238 130,238" fill="none" stroke="#F8C11A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom horizontal bar (left open, connecting on right) -->
+  <polyline points="270,238 270,258 130,258 130,278 270,278" fill="none" stroke="#F8C11A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ZAMZAM MALL text -->
+  <text x="200" y="322" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="42" fill="white" text-anchor="middle" letter-spacing="2">ZAMZAM MALL</text>
+
+  <!-- Yellow underline -->
+  <rect x="110" y="332" width="100" height="5" rx="2" fill="#F8C11A"/>
+
+  <!-- Tagline -->
+  <text x="225" y="348" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle" font-style="italic">Tout pour votre chez-vous</text>
+</svg>
